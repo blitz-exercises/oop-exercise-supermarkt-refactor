@@ -1,6 +1,5 @@
 package nl.blitz.supermarket;
 
-import org.approvaltests.Approvals;
 import org.junit.jupiter.api.Test;
 
 import java.util.Collections;

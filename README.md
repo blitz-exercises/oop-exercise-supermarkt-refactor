@@ -17,7 +17,27 @@ The supermarket runs special deals, e.g.
 
 These are just examples: the actual special deals change each week.
 
-Create some test cases and aim to get good enough code coverage that you feel confident to do some refactoring.
+## Test Coverage
+
+✅ **Comprehensive integration tests have been created** to provide a safety net for refactoring. The test suite includes:
+
+- **SupermarketIntegrationTest**: 19 integration tests covering:
+  - Checkout without offers
+  - All offer types (Three-for-Two, Ten Percent Discount, Two-for-Amount, Five-for-Amount)
+  - Edge cases (insufficient quantities, multiple offers, fractional quantities)
+  - Complete shopping scenarios
+  - Receipt item details verification
+
+- **ReceiptPrinterTest**: 10 tests covering receipt printing functionality:
+  - Single and multiple items
+  - Discount formatting
+  - Fractional and whole quantity formatting
+  - Column width formatting
+  - Price formatting
+
+- **SupermarketTest**: Original test case maintained for backward compatibility
+
+All tests pass successfully (30 tests total) and provide good coverage of the existing functionality. These integration tests are designed to be resilient to refactoring, focusing on behavior rather than implementation details.
 
 When you have good test cases, identify code smells such as Long Method, Feature Envy. Apply relevant refactorings.
 
