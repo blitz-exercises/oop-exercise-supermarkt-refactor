@@ -6,6 +6,8 @@ import java.util.List;
 
 public class Receipt {
 
+    // - **Receipt**: Contains the final list of items, discounts, and total price
+
     private final List<ReceiptItem> items = new ArrayList<>();
     private final List<Discount> discounts = new ArrayList<>();
 
