@@ -6,6 +6,8 @@ import java.util.Map;
 
 public class Teller {
 
+    // - **Teller**: Processes shopping carts and generates receipts with applied discounts
+
     private final SupermarketCatalog catalog;
     private final Map<Product, Offer> offers = new HashMap<>();
 

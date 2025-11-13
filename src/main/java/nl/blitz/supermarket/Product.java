@@ -2,7 +2,7 @@ package nl.blitz.supermarket;
 
 import java.util.Objects;
 
-public class Product {
+public abstract class Product {
 
     private final String name;
     private final ProductUnit unit;

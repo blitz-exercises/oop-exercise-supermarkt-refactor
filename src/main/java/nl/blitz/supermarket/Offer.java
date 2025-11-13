@@ -1,19 +1,16 @@
 package nl.blitz.supermarket;
 
-public class Offer {
+public abstract class Offer {
 
-    SpecialOfferType offerType;
-    private final Product product;
-    double argument;
+    protected final Product product;
 
-    public Offer(SpecialOfferType offerType, Product product, double argument) {
-        this.offerType = offerType;
-        this.argument = argument;
+    public Offer(Product product)  {
         this.product = product;
     }
 
-    Product getProduct() {
+    public Product getProduct() {
         return product;
     }
-}
 
+    public abstract Discount apply(double quantity, double unitPrice);
+}
